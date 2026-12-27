@@ -1,6 +1,10 @@
-verze=0.1
-soubor=lumen-0.1.elf
-velikost=524636
-sha256=5c8e42659e6c5a076bbc218500153fff6f25eb0e03263bcd7eb86062c4a924a4
-novinka=První verze Lumen OS
-podpis=304502203c1abcd9c0410c005bf114053fc490c55011858037c84187faa680f9c35b517c022100fc7b53c8db94ff78d428ea1fc0cd7f46324db395d78f08417087a67a26a10adf
+verze=0.3
+soubor=lumen-0.3.elf
+velikost=1601924
+sha256=77308dbc3f136a764aeb7a494aea43d1c0c98aab1517e065ef35ec922c6891c4
+novinka=Účty s heslem, soubory jsou zašifrované
+novinka=Body obnovení a nabídka obnovení (F8 při startu)
+novinka=Vlastní obrazovka pádu s QR kódem
+novinka=Aktualizace se stahují na pozadí
+novinka=Aktualizace už nepotřebují token
+podpis=304502210082587b131ddbdaf6c94aba4251b4620019de4444b1ab3bb7144b79858ff966a0022043bdc82b4d50b4d6db2a54e46582782f64c26472932947cc969a122f94c9cf3f

@@ -367,3 +367,18 @@ SOFTWARE.
 ===== Kořenové certifikáty =====
 
 Seznam důvěryhodných certifikačních autorit Mozilly (balíček ca-certificates), MPL 2.0, https://www.mozilla.org/MPL/2.0/
+
+
+===== Fotografie =====
+
+Upraveno: oříznutí, zmenšení, převod do JPG.
+Hory: On top of the Rubihorn, Matthias Niess, CC BY-SA 2.0, https://creativecommons.org/licenses/by-sa/2.0/
+Vlčí máky: The Land of Edonias, Giorgos Argyropoulos, CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+Hvězdná obloha: Cielo estrellado, Eduardo Diez Viñuela, CC BY-SA 2.0
+Zátoka: Halifax Sunset, Vlad Drobinin, CC BY-SA 2.0
+Les: Stone Mountain, Brad Huchteman, CC0
+Zdroj: balíčky ubuntu-wallpapers
+
+===== stb_image =====
+
+Sean Barrett a další, public domain, https://github.com/nothings/stb
