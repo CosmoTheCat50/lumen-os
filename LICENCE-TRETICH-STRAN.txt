@@ -382,3 +382,9 @@ Zdroj: balíčky ubuntu-wallpapers
 ===== stb_image =====
 
 Sean Barrett a další, public domain, https://github.com/nothings/stb
+
+===== Vesmírné pozadí =====
+
+Galaxie: Hubble eXtreme Deep Field, NASA, ESA, G. Illingworth, D. Magee, P. Oesch (UC Santa Cruz), R. Bouwens (Leiden University) a tým HUDF09, volné dílo. Oříznuto a ztmaveno.
+Povrch Země: Blue Marble Next Generation, NASA Earth Observatory (Reto Stöckli), volné dílo. Zmenšeno.
+Asteroidy, raketa, Slunce a animace: vlastní kresba Lumen OS.
