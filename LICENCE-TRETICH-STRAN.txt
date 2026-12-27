@@ -388,3 +388,11 @@ Sean Barrett a další, public domain, https://github.com/nothings/stb
 Galaxie: Hubble eXtreme Deep Field, NASA, ESA, G. Illingworth, D. Magee, P. Oesch (UC Santa Cruz), R. Bouwens (Leiden University) a tým HUDF09, volné dílo. Oříznuto a ztmaveno.
 Povrch Země: Blue Marble Next Generation, NASA Earth Observatory (Reto Stöckli), volné dílo. Zmenšeno.
 Asteroidy, raketa, Slunce a animace: vlastní kresba Lumen OS.
+
+===== stb_image_write =====
+
+Sean Barrett a další, public domain, https://github.com/nothings/stb
+
+===== Počasí =====
+
+Data poskytuje Open-Meteo.com pod licencí CC BY 4.0. Lumen OS se serveru ptá, jen když si uživatel sám zadá město.

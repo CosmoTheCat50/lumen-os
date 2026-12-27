@@ -1,7 +1,10 @@
-verze=0.3.1
-soubor=lumen-0.3.1.elf
-velikost=1954184
-sha256=34448dba81ae91fc77ddc49709ea8cff6e8f3bc1f6e9bb6413569ec63509ddf1
-novinka=Živý vesmír na přihlášení, při vytváření účtu a v obnovení
-novinka=Otáčí se Země, letí asteroidy a občas raketa
-podpis=3045022100883387b35837bf5b3da03a64046c9669fb36c6186a2adb82926c62b6904ef07302203448c4c7c3e3164c6e48581a41aa4240f76d6ddb5b39d9663734f7ff1122c931
+verze=0.4
+soubor=lumen-0.4.elf
+velikost=1962416
+sha256=0fce2207c3397833a35e1a217af754cbe540caddb80941a6a081b5946fe130c2
+novinka=Lumen jde nainstalovat na disk, pak naběhne i bez os.iso
+novinka=Zvuk, hudba a hry Raketa, Šachy a Solitér
+novinka=Lumen Script: vlastní programy v češtině
+novinka=Widgety, živá tapeta, spořič a animace oken
+novinka=Když spadne aplikace, zavře se jen ona
+podpis=304502207ce95830e24043c13c268b6cf40e34b980a14b147285b460e4a1e9c2f6df4b19022100e24c39a5d8a0c00e0d17a521a776b39aa676eded9f06f9728f3da8d64416bb7b
